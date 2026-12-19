@@ -1,8 +1,8 @@
 # Segment lifecycle in flash storage without local decryption
 
 Prototype, tests and capacity model accompanying the article
-«Життєвий цикл сегментів у флешсховищі без локального розшифрування»
-(Segment Lifecycle in Flash Storage Without Local Decryption), M. Gromov.
+«Програмні методи керування життєвим циклом сегментів захищеного флешсховища без локального розшифрування»
+(Software Methods for Segment Lifecycle Management in Secure Flash Storage Without Local Decryption), M. Gromov.
 
 The storage architecture this work extends is described in:
 Gromov, M. and Shaina, O. (2026) *Smart Technologies: Industrial and Civil Engineering*, 6(19), pp. 59–73.
