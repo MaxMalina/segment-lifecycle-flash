@@ -1,0 +1,14 @@
+{
+  "title": "Segment lifecycle in flash storage without local decryption: prototype, fault-injection tests and capacity model",
+  "upload_type": "software",
+  "description": "Python prototype of a segment lifecycle for flash storage of an autonomous device that cannot decrypt its own sealed segments: circular log over emulated NAND erase blocks, cumulative ML-DSA-44 acknowledgments with lazy persistence, bounded boot, fault-injection and differential tests, seeded defects, capacity model, and the raw results reported in the accompanying article.",
+  "creators": [
+    {"name": "Gromov, Maksym", "affiliation": "Kyiv Aviation Institute", "orcid": "0009-0000-9504-2366"}
+  ],
+  "license": "MIT",
+  "keywords": ["NAND flash", "crash consistency", "fault injection", "segment lifecycle", "ML-KEM", "ML-DSA", "autonomous devices"],
+  "language": "eng",
+  "related_identifiers": [
+    {"identifier": "10.32347/st.2026.6.1206", "relation": "isSupplementTo", "scheme": "doi"}
+  ]
+}

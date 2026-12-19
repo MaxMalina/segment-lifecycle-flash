@@ -1,0 +1,4 @@
+cryptography==51.0.1
+kyber-py==1.2.0
+dilithium-py==1.5.1
+matplotlib==3.11.2

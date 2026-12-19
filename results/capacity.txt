@@ -1,0 +1,33 @@
+== Format constants ==
+f = 39  z = 79  |H| = {'ML-KEM-512': 849, 'ML-KEM-768': 1169, 'ML-KEM-1024': 1649}  block summary b = 65  ack record k = 45
+
+== Scenario 1 (telemetry, article 1): L=1024 n=37 s=13 eta_P=1.135 p_seg=21 pages
+  128 MiB  B= 1024 delta_B<=2 E_eff=126976 w=726.5 B/s beta_open=2 T_auto=48.8 h T_ret=[48.8,48.9] h T_life(N_PE=1e5)=559 yr boot 1095 vs 65536 (59.9x)
+  512 MiB  B= 4096 delta_B<=2 E_eff=126976 w=726.5 B/s beta_open=2 T_auto=195.7 h T_ret=[195.7,195.8] h T_life(N_PE=1e5)=2235 yr boot 4167 vs 262144 (62.9x)
+  1 GiB    B= 8192 delta_B<=2 E_eff=126976 w=726.5 B/s beta_open=2 T_auto=391.5 h T_ret=[391.5,391.6] h T_life(N_PE=1e5)=4470 yr boot 8263 vs 524288 (63.5x)
+
+== Scenario 2 (high-rate stream, assumed): L=8153 n=32 s=8 eta_P=1.0205 p_seg=130 pages
+  128 MiB  N_PE=100000 T_auto=7.6 min  T_life=527.0 d (double erase: 263.5 d)  boot 1095 vs 65536
+  128 MiB  N_PE=  3000 T_auto=7.6 min  T_life=15.8 d (double erase: 7.9 d)  boot 1095 vs 65536
+  512 MiB  N_PE=100000 T_auto=30.3 min  T_life=2107.9 d (double erase: 1053.9 d)  boot 4167 vs 262144
+  512 MiB  N_PE=  3000 T_auto=30.3 min  T_life=63.2 d (double erase: 31.6 d)  boot 4167 vs 262144
+  1 GiB    N_PE=100000 T_auto=60.7 min  T_life=4216.3 d (double erase: 2108.1 d)  boot 8263 vs 524288
+  1 GiB    N_PE=  3000 T_auto=60.7 min  T_life=126.5 d (double erase: 63.2 d)  boot 8263 vs 524288
+  4 GiB    N_PE=100000 T_auto=242.8 min  T_life=16866.6 d (double erase: 8433.3 d)  boot 32839 vs 2097152
+  4 GiB    N_PE=  3000 T_auto=242.8 min  T_life=506.0 d (double erase: 253.0 d)  boot 32839 vs 2097152
+
+== T_auto: formula (lower bound) vs simulation ==
+  B=32 N_p=64 P=2048 L=1024 n=37 s=13: formula>= 4894 s, simulated 5146 s, ratio 1.051; delta_B=2; boot reads 103 (bound 103)
+  B=64 N_p=64 P=2048 L=1024 n=37 s=13: formula>= 10487 s, simulated 10830 s, ratio 1.033; delta_B=2; boot reads 135 (bound 135)
+  B=48 N_p=64 P=2048 L=480 n=20 s=4: formula>= 3410 s, simulated 3597 s, ratio 1.055; delta_B=2; boot reads 119 (bound 119)
+  B=512 N_p=16 P=2048 L=8153 n=32 s=8: formula>= 39 s, simulated 45 s, ratio 1.136; delta_B=5; boot reads 533 (bound 533)
+  B=256 N_p=64 P=2048 L=8153 n=32 s=8: formula>= 112 s, simulated 117 s, ratio 1.045; delta_B=5; boot reads 327 (bound 327)
+  B=64 N_p=32 P=512 L=200 n=10 s=2: formula>= 583 s, simulated 667 s, ratio 1.144; delta_B=4; boot reads 102 (bound 102)
+  B=64 N_p=20 P=256 L=1024 n=1 s=1: formula>= 83 s, simulated 96 s, ratio 1.158; delta_B=10; boot reads 89 (bound 90)
+
+== T_ret (RING, no contact): formula lower bound (B_L-2)E_eff/w vs simulated min..max ==
+  B=32 N_p=64 P=2048 L=1024 n=37 s=13: formula>= 4894 s, simulated 5150..5310 s, min ratio 1.052
+  B=48 N_p=64 P=2048 L=480 n=20 s=4: formula>= 3410 s, simulated 3601..3679 s, min ratio 1.056
+  B=64 N_p=32 P=512 L=200 n=10 s=2: formula>= 583 s, simulated 667..678 s, min ratio 1.143
+  B=64 N_p=20 P=256 L=1024 n=1 s=1: formula>= 84 s, simulated 96..96 s, min ratio 1.138
+  B=128 N_p=16 P=2048 L=8153 n=32 s=8: formula>= 10 s, simulated 11..11 s, min ratio 1.117

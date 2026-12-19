@@ -1,0 +1,94 @@
+{
+ "design": {
+  "half": {
+   "images": 28096,
+   "permanent_stop": 0,
+   "examples": []
+  },
+  "full": {
+   "images": 28096,
+   "permanent_stop": 0,
+   "examples": []
+  }
+ },
+ "ack_in_log": {
+  "half": {
+   "images": 28178,
+   "permanent_stop": 233,
+   "examples": [
+    [
+     24,
+     20,
+     1,
+     [
+      4,
+      8,
+      512
+     ],
+     "program"
+    ],
+    [
+     24,
+     20,
+     1,
+     [
+      3,
+      8,
+      512
+     ],
+     "program"
+    ],
+    [
+     24,
+     50,
+     1,
+     [
+      4,
+      8,
+      512
+     ],
+     "program"
+    ]
+   ]
+  },
+  "full": {
+   "images": 28178,
+   "permanent_stop": 1049,
+   "examples": [
+    [
+     24,
+     1,
+     1,
+     [
+      6,
+      4,
+      1024
+     ],
+     "program"
+    ],
+    [
+     24,
+     1,
+     3,
+     [
+      6,
+      4,
+      1024
+     ],
+     "program"
+    ],
+    [
+     24,
+     3,
+     1,
+     [
+      4,
+      8,
+      512
+     ],
+     "program"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Segment lifecycle in flash storage without local decryption: prototype, fault-injection tests and capacity model"
+authors:
+  - family-names: Gromov
+    given-names: Maksym
+    affiliation: "Kyiv Aviation Institute"
+    orcid: "https://orcid.org/0009-0000-9504-2366"
+version: 1.0.0
+date-released: 2026-12-19
+license: MIT
+keywords: [NAND flash, crash consistency, fault injection, segment lifecycle, ML-KEM, ML-DSA, autonomous devices]
+references:
+  - type: article
+    title: "A method for designing the software architecture of persistent storage for autonomous devices without local decryption capability"
+    authors:
+      - family-names: Gromov
+        given-names: Maksym
+      - family-names: Shaina
+        given-names: Oleksii
+    journal: "Smart Technologies: Industrial and Civil Engineering"
+    volume: 6
+    issue: 19
+    start: 59
+    end: 73
+    year: 2026
+    doi: 10.32347/st.2026.6.1206
