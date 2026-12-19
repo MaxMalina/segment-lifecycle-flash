@@ -23,7 +23,7 @@ def arrow(ax, a, b, text="", rad=0.0, fs=7.5, off=(0, 0.12), ls="-"):
 # ---------------- Fig. 1: extended segment lifecycle
 fig, ax = plt.subplots(figsize=(7.2, 3.9)); ax.set_xlim(0, 12); ax.set_ylim(-0.7, 5.4); ax.axis("off")
 ax.add_patch(FancyBboxPatch((0.15, 2.45), 4.6, 2.75, boxstyle="round,pad=0.02", fc="#f2f2f2", ec="#999999", lw=0.8))
-ax.text(2.45, 4.95, "запис сегмента (Gromov, unpublished)", fontsize=7.5, ha="center", color="#555555")
+ax.text(2.45, 4.95, "запис сегмента (Gromov and Shaina, 2026)", fontsize=6.8, ha="center", color="#555555")
 box(ax, 1.2, 4.15, 1.6, 0.55, "OPENING", fs=8.5)
 box(ax, 3.6, 4.15, 1.4, 0.55, "OPEN", fs=8.5)
 box(ax, 1.2, 3.0, 1.6, 0.55, "SEALED", fc="#e8e8e8", fs=8.5)
@@ -44,9 +44,9 @@ arrow(ax, (10.0, 2.7), (10.0, 1.1), "Erase(β):\nls(succ β) ≤ W", off=(1.05, 
 arrow(ax, (6.9, 2.72), (6.0, 1.1), "", ls="--")
 arrow(ax, (1.0, 2.72), (4.45, 0.9), "", rad=0.2, ls="--")
 ax.text(2.0, 0.65, "Erase(β) за політики\nкругового перезапису", fontsize=7, ha="center", color="#222222")
-ax.text(0.2, 0.05, "* EXPORTED — оперативний стан: після збою експорт повторюється від W + 1.", fontsize=6.8, ha="left", color="#333333")
+ax.text(0.2, 0.05, "* EXPORTED є оперативним станом, після збою експорт повторюється від W + 1.", fontsize=6.8, ha="left", color="#333333")
 ax.text(0.2, -0.22, "DISCARDED (заголовок не синхронізовано) на носії не відображається.", fontsize=6.8, ha="left", color="#333333")
-ax.text(0.2, -0.49, "ACKED і RELEASED обчислюються з W і журналу; EVICTED до переходу W за розрив — i > W; RECLAIMED і EVICTED розрізняє архів R.", fontsize=6.8, ha="left", color="#333333")
+ax.text(0.2, -0.49, "ACKED і RELEASED обчислюються з W і журналу. Для EVICTED до переходу W за розрив i > W. RECLAIMED і EVICTED розрізняє архів R.", fontsize=6.8, ha="left", color="#333333")
 fig.tight_layout(); fig.savefig(os.path.join(OUT, "fig1_lifecycle.png"), dpi=300, bbox_inches="tight", pad_inches=0.03); plt.close(fig)
 
 # ---------------- Fig. 2: circular log over erase blocks
@@ -72,7 +72,7 @@ for j, tx in enumerate(("ACK, ACK, …\n(активний)", "старші\nACK"
 ax.text(14.15, 3.55, "область підтверджень (k блоків)", fontsize=7.5, ha="center")
 ax.plot([12.6, 12.6], [1.3, 3.4], color="#555555", lw=0.8, ls=":")
 ax.annotate("", xy=(12.3, 1.2), xytext=(0.3, 1.2), arrowprops=dict(arrowstyle="-|>", lw=0.9))
-ax.text(6.2, 0.95, "циклічний порядок відкриття блоків журналу; σ — порядковий номер відкриття, ls — останній заголовок до відкриття", fontsize=7, ha="center")
+ax.text(6.2, 0.95, "циклічний порядок відкриття блоків журналу, σ позначає порядковий номер відкриття, ls останній заголовок до відкриття", fontsize=7, ha="center")
 ax.text(7.8, 0.35, "Журнал = ланцюг блоків 1–4 з послідовними σ, що закінчується головою. Хвіст стирається лише після ACK з W ≥ ls(блок 2) = 42",
         fontsize=6.8, ha="center")
 fig.tight_layout(); fig.savefig(os.path.join(OUT, "fig2_log.png"), dpi=300, bbox_inches="tight", pad_inches=0.03); plt.close(fig)
